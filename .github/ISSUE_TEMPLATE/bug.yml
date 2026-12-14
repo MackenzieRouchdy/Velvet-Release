@@ -1,0 +1,98 @@
+name: Bug report
+description: Something in Velvet does not work, or works in a way you did not expect.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Velvet. This report is **public**. Do not paste passwords, API keys, tokens, private code or anything else you would not post on the internet.
+
+  - type: input
+    id: version
+    attributes:
+      label: Velvet version
+      description: Shown in the About window and at the bottom of the app window. The installer's file name has it too.
+      placeholder: 0.5.0-rc.2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Computer
+      options:
+        - macOS (Apple Silicon)
+        - Windows x64 (Intel or AMD)
+        - Windows ARM64 (such as Snapdragon)
+    validations:
+      required: true
+
+  - type: input
+    id: os-version
+    attributes:
+      label: Operating system version
+      description: "macOS: Apple menu → About This Mac. Windows: Settings → System → About."
+      placeholder: macOS 26.1, or Windows 11 24H2
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Downloading or installing
+        - Starting the app
+        - Signing in
+        - Chatting with the agent
+        - The agent running commands or editing files
+        - Settings
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw. Copy the exact text of any error message.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open a project folder
+        2. Ask the agent to ...
+        3. See the error
+    validations:
+      required: false
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Does it happen every time?
+      options:
+        - Every time
+        - Sometimes
+        - Only once so far
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here. Check that they show nothing private.
+    validations:
+      required: false

@@ -46,3 +46,7 @@ The first line downloads the installer to your Downloads folder, and the second 
 ## Update
 
 Download the newest installer from Releases and run it, or on macOS replace the app in Applications.
+
+## Report a problem
+
+Open [a bug report](https://github.com/MackenzieRouchdy/Velvet-Release/issues/new?template=bug.yml) and fill in the form. Reports are public, so leave out passwords, keys, tokens and private code.
