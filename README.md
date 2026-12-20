@@ -1,5 +1,7 @@
 # Velvet
 
+Velvet is a desktop app for AI coding agents that work inside limits you set. Website: **[velvetcode.dev](https://velvetcode.dev/)**
+
 This repository is where you download Velvet. It holds no source code.
 
 ## Install on macOS
